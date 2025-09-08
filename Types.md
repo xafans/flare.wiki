@@ -1,5 +1,3 @@
-# Types
-
 ## MaybePromise<T>
 `T | Promise<T>` – allows a handler to return either a promise or a synchronous value.
 
