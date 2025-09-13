@@ -1,14 +1,25 @@
-# Welcome to Flare.ts Wiki
+# Flare
 
-Flare is a lightweight TypeScript event handling library.
+**Flare** is a lightweight **TypeScript event handling library** designed for modern applications. It provides flexible, safe, and type-safe event management.
 
 ---
 
-## Wiki Pages
+## Key Features
 
-- [Introduction](Introduction) – Learn what Flare is and why use it  
-- [Getting Started](Getting-Started) – How to install and use Flare 
-- [Examples](Examples) – Real code examples  
-- [Advanced](Advanced) – Tips and best practices  
-- [API Reference](API-Reference) – Detailed documentation of all methods
-- [Types](Types) – Explanation of Flare types and interfaces
+- Multiple handlers per event without duplicates  
+- Support for **synchronous** and **asynchronous** handlers  
+- **Interceptors**: run code before or after an event  
+- **Middlewares**: modify payloads or stop events  
+- Control execution strategy: **parallel** or **serial**  
+- Timeout and error handling  
+
+---
+
+## Why Flare?
+
+Flare provides more control than a basic event emitter:
+
+- Stop events mid-chain using middleware or interceptors  
+- Modify event payloads dynamically  
+- Choose execution strategy to optimize performance  
+- Fully typed with TypeScript, ensuring **compile-time safety**
